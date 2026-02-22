@@ -1,0 +1,2 @@
+﻿My notes on embeddings: unified vector spaces allow semantic matching across notes and code comments.
+Approximate nearest neighbor indexing improves retrieval latency for larger knowledge bases.

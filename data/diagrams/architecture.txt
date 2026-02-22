@@ -1,0 +1,2 @@
+﻿System architecture diagram for personal KB ingestion pipeline.
+Includes parsers for notes, code snippets, and diagram captions feeding a unified embedding + vector index.
